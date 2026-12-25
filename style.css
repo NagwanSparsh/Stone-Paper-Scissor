@@ -1,0 +1,82 @@
+.Heading {
+    background-color: aqua;
+    font-family: 'Courier New', Courier, monospace;
+    color: darkblue;
+    height: 60px;
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Select{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 70px;
+}
+.sel {
+    background-color: darkslateblue;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: aliceblue;
+    height: 150px;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 60px;
+    border: 3px lightblue solid;
+    border-radius: 10px;
+}
+.sel:hover {
+    opacity: 0.85;
+    zoom: 1.1;
+    transition-duration: 0.5s;
+    margin: 48.3px;
+}
+.score{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+}
+.comp-sc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100px;
+    width: 100px;
+    margin: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+}
+.user-sc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100px;
+    width: 100px;
+    margin: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+}
+#yourScore{
+    font-size: xxx-large;
+}
+#compScore{
+    font-size: xxx-large;
+}
+.SCORE{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.Statement{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: xxx-large;
+    font-weight: bold;
+}
